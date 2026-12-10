@@ -29,6 +29,7 @@ jobs:
     timeout-minutes: 120
     env:
       DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+      VERSION_NAME: 0.2-perf
     steps:
       - uses: actions/checkout@v7
         with:
